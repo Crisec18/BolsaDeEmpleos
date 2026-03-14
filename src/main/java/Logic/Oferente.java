@@ -14,7 +14,7 @@ import lombok.Setter;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-
+//trabajadores buscando el empleo
 public class Oferente {
     @Id
     private String id;
